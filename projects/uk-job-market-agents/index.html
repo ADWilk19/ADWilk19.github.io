@@ -1,0 +1,442 @@
+<!DOCTYPE html><html lang="en-GB" data-astro-cid-z4jru4n3><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="An agent-assisted analytical pipeline for transforming unstructured UK job advertisements into validated, reproducible labour market intelligence."><link rel="canonical" href="https://adwilk19.github.io/projects/uk-job-market-agents/"><meta property="og:url" content="https://adwilk19.github.io/projects/uk-job-market-agents/"><meta property="og:type" content="website"><meta property="og:site_name" content="Alex Wilkinson"><meta property="og:locale" content="en_GB"><meta property="og:title" content="From Job Advertisements to Trustworthy Analytics | Alex Wilkinson"><meta property="og:description" content="An agent-assisted analytical pipeline for transforming unstructured UK job advertisements into validated, reproducible labour market intelligence."><meta name="twitter:card" content="summary"><meta name="twitter:title" content="From Job Advertisements to Trustworthy Analytics | Alex Wilkinson"><meta name="twitter:description" content="An agent-assisted analytical pipeline for transforming unstructured UK job advertisements into validated, reproducible labour market intelligence."><meta name="generator" content="Astro v7.4.14"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><title>From Job Advertisements to Trustworthy Analytics | Alex Wilkinson</title><style>:root{color-scheme:dark;--colour-background:#101820;--colour-surface:#1c2933;--colour-border:#354653;--colour-text:#f0f3f5;--colour-text-muted:#bac4cc;--colour-primary:#75c9b1;--colour-secondary:#487fae;--colour-tertiary:#e5a05b;--font-sans:system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;--font-mono:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;--space-xs:.25rem;--space-sm:.5rem;--space-md:1rem;--space-lg:1.5rem;--space-xl:2rem;--space-2xl:3rem;--space-3xl:4rem;--width-content:72rem;--width-prose:72ch;--radius-sm:.375rem;--radius-md:.75rem;--radius-lg:1rem}*,:before,:after{box-sizing:border-box}html{font-family:var(--font-sans);background:var(--colour-background);color:var(--colour-text)}body{margin:0;line-height:1.65}.content-container{width:min(calc(100% - 2 * var(--space-lg)), var(--width-content));margin-inline:auto}h1,h2,h3,h4{line-height:1.2}a{color:var(--colour-primary);text-underline-offset:.2em}a:hover{color:var(--colour-tertiary)}:focus-visible{outline:2px solid var(--colour-primary);outline-offset:4px}img{max-width:100%;height:auto;display:block}code,pre{font-family:var(--font-mono)}::selection{background:var(--colour-primary);color:var(--colour-background)}.site-header[data-astro-cid-nen7h5rs]{border-bottom:1px solid var(--colour-border)}.header-container[data-astro-cid-nen7h5rs]{padding-block:var(--space-lg);justify-content:space-between;align-items:center;gap:var(--space-md);flex-wrap:wrap;display:flex}.brand[data-astro-cid-nen7h5rs]{color:var(--colour-text);letter-spacing:-.025em;font-size:1.25rem;font-weight:700;text-decoration:none}.brand-accent[data-astro-cid-nen7h5rs]{color:var(--colour-tertiary)}nav[data-astro-cid-nen7h5rs]{gap:var(--space-lg);flex-wrap:wrap;display:flex}nav[data-astro-cid-nen7h5rs] a[data-astro-cid-nen7h5rs]{color:var(--colour-text-muted);padding:var(--space-xs);font-size:.95rem;text-decoration:none}nav[data-astro-cid-nen7h5rs] a[data-astro-cid-nen7h5rs]:hover{color:var(--colour-primary)}@media (width<=35rem){.header-container[data-astro-cid-nen7h5rs]{flex-direction:column;align-items:flex-start}}.site-footer[data-astro-cid-jo6i4kqk]{border-top:1px solid var(--colour-border)}.footer-container[data-astro-cid-jo6i4kqk]{padding-block:var(--space-lg);justify-content:space-between;gap:var(--space-md);color:var(--colour-text-muted);flex-wrap:wrap;font-size:.875rem;display:flex}p[data-astro-cid-jo6i4kqk]{margin:0}.content-container[data-astro-cid-z4jru4n3]{padding-block:var(--space-2xl)}.skip-link[data-astro-cid-z4jru4n3]{top:var(--space-md);left:var(--space-md);padding:var(--space-sm) var(--space-md);background:var(--colour-surface);z-index:100;position:fixed;transform:translateY(-200%)}.skip-link[data-astro-cid-z4jru4n3]:focus{transform:translateY(0)}.technologies[data-astro-cid-2sxxdaal]{gap:var(--space-sm);margin-block:var(--space-lg);flex-wrap:wrap;padding:0;list-style:none;display:flex}.technologies[data-astro-cid-2sxxdaal] li[data-astro-cid-2sxxdaal]{border:1px solid var(--colour-border);border-radius:var(--radius-sm);padding:var(--space-xs) var(--space-sm);font-family:var(--font-mono);color:var(--colour-text-muted);overflow-wrap:anywhere;min-width:0;font-size:.8rem}
+</style><link rel="stylesheet" href="/_astro/_..Bbtlz8Aj.css"></head><body data-astro-cid-z4jru4n3><a class="skip-link" href="#main-content" data-astro-cid-z4jru4n3>Skip to content</a><header class="site-header" data-astro-cid-nen7h5rs><div class="content-container header-container" data-astro-cid-nen7h5rs><a class="brand" href="/" data-astro-cid-nen7h5rs>Alex Wilkinson<span class="brand-accent" data-astro-cid-nen7h5rs>.</span></a><nav aria-label="Main navigation" data-astro-cid-nen7h5rs><a href="/" data-astro-cid-nen7h5rs>Home</a><a href="/#projects" data-astro-cid-nen7h5rs>Projects</a><a href="/#about" data-astro-cid-nen7h5rs>About</a></nav></div></header><main id="main-content" class="content-container" tabindex="-1" data-astro-cid-z4jru4n3><article class="case-study" data-astro-cid-s35pujdj><a class="back-link" href="/#projects" data-astro-cid-s35pujdj>&larr; Back to projects</a><header class="project-header" data-astro-cid-s35pujdj><p class="eyebrow" data-astro-cid-s35pujdj>PROJECT CASE STUDY</p><h1 data-astro-cid-s35pujdj>From Job Advertisements to Trustworthy Analytics</h1><p class="description" data-astro-cid-s35pujdj>An agent-assisted analytical pipeline for transforming unstructured UK job advertisements into validated, reproducible labour market intelligence.</p><ul class="technologies" aria-label="Technologies" data-astro-cid-2sxxdaal><li data-astro-cid-2sxxdaal>Python</li><li data-astro-cid-2sxxdaal>Pydantic</li><li data-astro-cid-2sxxdaal>Pytest</li><li data-astro-cid-2sxxdaal>Plotly</li><li data-astro-cid-2sxxdaal>LLMs</li></ul></header><nav class="table-of-contents" aria-label="Article contents" data-astro-cid-p33bl5ka><h2 data-astro-cid-p33bl5ka>Contents</h2><ul data-astro-cid-p33bl5ka><li data-astro-cid-p33bl5ka><a href="#executive-summary" data-astro-cid-p33bl5ka>Executive summary</a></li><li data-astro-cid-p33bl5ka><a href="#1-introduction" data-astro-cid-p33bl5ka>1. Introduction</a></li><li data-astro-cid-p33bl5ka><a href="#2-data-provenance" data-astro-cid-p33bl5ka>2. Data provenance</a></li><li data-astro-cid-p33bl5ka><a href="#3-system-architecture" data-astro-cid-p33bl5ka>3. System architecture</a></li><li data-astro-cid-p33bl5ka><a href="#4-analytical-principles" data-astro-cid-p33bl5ka>4. Analytical principles</a></li><li data-astro-cid-p33bl5ka><a href="#5-reproducible-demonstration" data-astro-cid-p33bl5ka>5. Reproducible demonstration</a></li><li data-astro-cid-p33bl5ka><a href="#6-technical-deep-dive" data-astro-cid-p33bl5ka>6. Technical deep dive</a></li><li data-astro-cid-p33bl5ka><a href="#7-testing-and-reproducibility" data-astro-cid-p33bl5ka>7. Testing and reproducibility</a></li><li data-astro-cid-p33bl5ka><a href="#8-limitations" data-astro-cid-p33bl5ka>8. Limitations</a></li><li data-astro-cid-p33bl5ka><a href="#9-conclusion" data-astro-cid-p33bl5ka>9. Conclusion</a></li><li data-astro-cid-p33bl5ka><a href="#10-future-development" data-astro-cid-p33bl5ka>10. Future development</a></li></ul></nav><div class="prose" data-diagram-links data-project-base data-local-figures="false" data-astro-cid-s35pujdj><h2 id="executive-summary">Executive summary</h2>
+<p>Version 1.0.0 is complete. The approved synthetic source archive and checksum are linked below; public deployment and reader verification remain outstanding.</p>
+<p>UK Job Market Agents investigates how unstructured job advertisements can be transformed into trustworthy, reproducible analytical outputs through a combination of language model interpretation and deterministic software engineering.</p>
+<p>The project addresses three fundamental analytical challenges: advertisement identity does not establish vacancy identity, data completeness does not establish reliability, and successful information recognition does not establish analytical eligibility.</p>
+<p>The resulting Python architecture separates probabilistic interpretation from deterministic validation, preserving evidence provenance, explicit review decisions and reproducible analytical populations.</p>
+<p>A controlled experiment using six synthetic advertisements demonstrates classification reconciliation, salary verification, failure isolation and deterministic reporting. Four advertisements have approved role classifications, while one satisfies annual salary eligibility.</p>
+<p>These results demonstrate controlled system behaviour rather than language model accuracy or empirical labour market characteristics.</p>
+<p>The project’s principal contribution is an analytical architecture in which language models assist interpretation without controlling the rules that determine analytical acceptance.</p>
+<h2 id="1-introduction">1. Introduction</h2>
+<p>Job advertisements are a potentially valuable source of labour market intelligence. However, transforming unstructured advertisements into reliable analytical observations presents several challenges: repeated content, ambiguous occupational classifications, inconsistent salary formats and provider-generated estimates.</p>
+<p>The availability of data does not necessarily establish its suitability for analysis.</p>
+<p>This project investigates how agent-assisted interpretation and deterministic software engineering can be combined to address these challenges. Its objective is to establish a reliable, transparent and reproducible analytical methodology rather than estimate the characteristics of the UK labour market as a whole.</p>
+<p>The resulting system separates information extraction from analytical acceptance, ensuring that uncertainty remains visible throughout the processing lifecycle.</p>
+<h2 id="2-data-provenance">2. Data provenance</h2>
+<p>The original exploratory research uses locally preserved responses from the <a href="https://www.adzuna.co.uk/">Adzuna API</a>, covering searches for data engineering, analytics engineering and data science positions within the United Kingdom.</p>
+<p>Several characteristics of this source informed the design of the analytical pipeline:</p>
+<ul>
+<li>Search queries are not equivalent to validated occupational classifications.</li>
+<li>Advertisement identifiers do not necessarily identify distinct underlying vacancies.</li>
+<li>Description excerpts may omit information available in complete advertisements.</li>
+<li>Provider-generated salary estimates must remain distinguishable from advertised salary evidence.</li>
+</ul>
+<p>Source responses and associated metadata are preserved locally to support traceability and controlled replay.</p>
+<p>Redistribution clearance for the original research data remains outstanding. The demonstration therefore uses constructed advertisements and controlled interpretation responses. Two salary examples were replaced with newly authored synthetic text after a provenance review; the approved v1.0.0 distribution retains those replacements and excludes historical empirical material. Its MIT licence applies only to the curated software and accompanying distribution records, not to the private research data, manuscript or Plotly assets. Alex has approved the validated replacement archive. Its download links are integrated for local production validation; public deployment and reader verification have not yet occurred.</p>
+<p>These synthetic observations demonstrate system behaviour rather than empirical labour market characteristics.</p>
+<h2 id="3-system-architecture">3. System architecture</h2>
+<p>The architecture is founded on a deliberate separation of responsibilities:</p>
+<p><strong>Agents interpret. Deterministic software enforces.</strong></p>
+<p>Language models are used where interpretation is necessary, particularly when advertisement content is ambiguous or inconsistently structured.</p>
+<p>Deterministic software governs decisions that can be expressed through explicit, testable rules.</p>
+<p><img alt="Language model agents propose interpretations. Deterministic code enforces the downstream rules." loading="lazy" decoding="async" width="253" height="359" src="/_astro/architectural_principle.6BLTo5wr_1W7if8.svg"></p>
+<h3 id="31-agent-assisted-interpretation">3.1 Agent-assisted interpretation</h3>
+<p>Language model agents are responsible for proposing:</p>
+<ul>
+<li>Occupational role classifications.</li>
+<li>Working-pattern classifications.</li>
+<li>Candidate salary evidence.</li>
+</ul>
+<p>These interpretations are treated as proposals rather than authoritative analytical observations.</p>
+<h3 id="32-deterministic-enforcement">3.2 Deterministic enforcement</h3>
+<p>Python and Pydantic govern the structural and analytical contracts of the system, including:</p>
+<ul>
+<li>Schema validation and permitted classifications.</li>
+<li>Classification reconciliation.</li>
+<li>Evidence provenance and salary verification.</li>
+<li>Numerical constraints and supported salary periods.</li>
+<li>Analytical eligibility and population selection.</li>
+<li>Report construction and output serialisation.</li>
+</ul>
+<p>An interpretation must satisfy the relevant deterministic policies before it can contribute to an analytical result. Deterministic enforcement makes those decisions testable and repeatable; it does not make the policies or accepted interpretations infallible.</p>
+<p><img alt="Candidate salary evidence is checked against the advert. Supported evidence is verified, ambiguous or unsupported evidence requires review, and an advert with no salary evidence remains without a verified salary." loading="lazy" decoding="async" width="689" height="712" src="/_astro/salary_verification.DcXtwGfz_WVilP.svg"></p>
+<h3 id="33-orchestration-and-failure-isolation">3.3 Orchestration and failure isolation</h3>
+<p>The processing architecture coordinates classification, reconciliation, salary assessment and record construction.</p>
+<p>Disagreement between classification methods can result in a review-required outcome. Salary evidence may independently require review without invalidating an otherwise approved occupational classification.</p>
+<p>Failures are represented explicitly rather than silently discarded. This allows analytical populations to be reconciled against the original processing population.</p>
+<h3 id="34-analytical-outputs">3.4 Analytical outputs</h3>
+<p>Validated records are transformed into structured analytical outputs using deterministic selection and aggregation policies.</p>
+<p>Role eligibility and annual salary eligibility are evaluated independently. Each reported measurement retains an explicit denominator, ensuring that exclusions and incomplete coverage remain visible.</p>
+<p>The architecture therefore separates the interpretation of evidence from the authority to determine what that evidence can legitimately support.</p>
+<h2 id="4-analytical-principles">4. Analytical principles</h2>
+<p>The research and development process identified three important distinctions between available data and trustworthy analytical evidence.</p>
+<h3 id="41-advertisement-identity-is-not-vacancy-identity">4.1 Advertisement identity is not vacancy identity</h3>
+<p>A unique advertisement identifier establishes the identity of a provider record, but does not necessarily establish the identity of an underlying vacancy.</p>
+<p>Different advertisements may contain identical or substantially similar content. Conversely, similar advertisements may represent genuinely distinct employment opportunities.</p>
+<p>Repeated content is therefore treated as a data-quality diagnostic rather than definitive evidence of duplicate vacancies.</p>
+<p>This distinction prevents record-level uniqueness from being incorrectly interpreted as vacancy-level uniqueness.</p>
+<h3 id="42-data-completeness-does-not-establish-reliability">4.2 Data completeness does not establish reliability</h3>
+<p>A populated salary field does not necessarily contain a verified advertised salary.</p>
+<p>Provider-generated estimates and explicitly advertised salary evidence represent different categories of information. Combining them without preserving their provenance risks introducing unsupported observations into analytical populations.</p>
+<p>The pipeline retains provider salary metadata separately from verified salary evidence.</p>
+<p>Completeness is consequently treated as a measure of information availability, not a guarantee of analytical reliability.</p>
+<h3 id="43-recognition-does-not-establish-analytical-eligibility">4.3 Recognition does not establish analytical eligibility</h3>
+<p>Successfully recognising a salary quotation is only one stage of evidence assessment.</p>
+<p>A recognised amount may still be unsuitable for annual salary analysis because its payment period is ambiguous, its value is approximate, or the available source content is incomplete.</p>
+<p>The system distinguishes three responsibilities:</p>
+<ul>
+<li><strong>Recognition:</strong> Identify and interpret the numerical structure of salary evidence.</li>
+<li><strong>Verification:</strong> Establish whether the proposed evidence satisfies deterministic validation requirements.</li>
+<li><strong>Eligibility:</strong> Determine whether verified evidence satisfies the policy governing a particular analytical population.</li>
+</ul>
+<p>A verified daily rate, for example, is not automatically eligible for annual salary analysis.</p>
+<p>This separation allows recognition capabilities to improve without implicitly relaxing analytical standards.</p>
+<h2 id="5-reproducible-demonstration">5. Reproducible demonstration</h2>
+<p>A controlled experiment uses six constructed job advertisements intended as synthetic scenarios to demonstrate the behaviour of the production pipeline.</p>
+<p>The experiment supplies controlled interpretation responses in place of live language model inference. Production reconciliation, validation, orchestration and analytical policies remain active.</p>
+<h3 id="51-experimental-scenarios">5.1 Experimental scenarios</h3>
+<table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>Processing outcome</th>
+<th>Salary outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Explicit annual range</td>
+<td>Processed</td>
+<td>Verified; annual eligible</td>
+</tr>
+<tr>
+<td>Explicit daily range</td>
+<td>Processed</td>
+<td>Verified; not annual eligible</td>
+</tr>
+<tr>
+<td>Ambiguous salary period</td>
+<td>Processed</td>
+<td>Review required</td>
+</tr>
+<tr>
+<td>Incomplete description</td>
+<td>Processed</td>
+<td>Extraction gated off</td>
+</tr>
+<tr>
+<td>Classification disagreement</td>
+<td>Review required</td>
+<td>Extraction not attempted</td>
+</tr>
+<tr>
+<td>Classification-agent failure</td>
+<td>Failed</td>
+<td>Extraction not attempted</td>
+</tr>
+</tbody>
+</table>
+<p>These scenarios exercise successful processing, analytical exclusion, incomplete evidence, classification disagreement and controlled failure.</p>
+<h3 id="52-processing-outcomes">5.2 Processing outcomes</h3>
+<p>All six advertisements remain represented in the record-level output, including observations requiring review and those that fail processing.</p>
+<figure
+    class="interactive-figure"
+    data-interactive-src="/assets/projects/uk-job-market-agents/visualisations/processing_outcomes.html"
+>
+    <iframe
+        title="Processing outcomes for six synthetic job advertisements"
+        loading="lazy"
+        sandbox="allow-scripts"
+    ></iframe>
+    <p class="interactive-figure-unavailable">
+        The interactive view awaits publication clearance.
+        Numerical results remain available in the accompanying table.
+    </p>
+    <noscript><p>Interactive figures require JavaScript; use the accompanying numerical table.</p></noscript>
+    <p class="interactive-figure-mobile-note">
+        Open the interactive figure separately, or refer to
+        the accompanying table for the numerical results.
+    </p>
+    <a class="interactive-figure-link">
+        Open interactive processing outcomes figure
+    </a>
+    <figcaption>
+        Processing outcomes for six synthetic job advertisements,
+        including processed, review-required and failed records.
+    </figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>Outcome</th>
+<th style="text-align: right">Records</th>
+<th style="text-align: right">Proportion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Processed</td>
+<td style="text-align: right">4</td>
+<td style="text-align: right">66.7%</td>
+</tr>
+<tr>
+<td>Classification review required</td>
+<td style="text-align: right">1</td>
+<td style="text-align: right">16.7%</td>
+</tr>
+<tr>
+<td>Failed</td>
+<td style="text-align: right">1</td>
+<td style="text-align: right">16.7%</td>
+</tr>
+<tr>
+<td>Total</td>
+<td style="text-align: right">6</td>
+<td style="text-align: right">100%</td>
+</tr>
+</tbody>
+</table>
+<p>Percentages are rounded independently.</p>
+<p>Preserving unsuccessful outcomes allows processing results to be reconciled against the original input population.</p>
+<h3 id="53-analytical-eligibility">5.3 Analytical eligibility</h3>
+<p>Processing success alone does not establish eligibility for every analytical purpose.</p>
+<figure
+    class="interactive-figure"
+    data-interactive-src="/assets/projects/uk-job-market-agents/visualisations/analytical_eligibility.html"
+>
+    <iframe
+        title="Independent role and salary analytical eligibility"
+        loading="lazy"
+        sandbox="allow-scripts"
+    ></iframe>
+    <p class="interactive-figure-unavailable">
+        The interactive view awaits publication clearance.
+        Numerical results remain available in the accompanying table.
+    </p>
+    <noscript><p>Interactive figures require JavaScript; use the accompanying numerical table.</p></noscript>
+    <p class="interactive-figure-mobile-note">
+        Open the interactive figure separately, or refer to
+        the accompanying table for the numerical results.
+    </p>
+    <a class="interactive-figure-link">
+        Open interactive analytical eligibility figure
+    </a>
+    <figcaption>
+        Independent occupational role and annual salary
+        eligibility across six synthetic job advertisements.
+    </figcaption>
+</figure>
+<p>Count is the numerator, Total is the denominator, and Rate is the resulting coverage.</p>
+<p>Here, role eligibility means a processed record with a non-null approved classification. It includes <code>OTHER</code> and <code>UNKNOWN</code> if supplied as approved rows; it is not a measure of known, in-scope occupations. Normal rules can agree with a model on <code>OTHER</code>, but never emit role <code>UNKNOWN</code>, so a model-only <code>UNKNOWN</code> requires review. The four approved records in this demonstration are data-engineering classifications. This clarification changes neither the table nor its denominators.</p>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th style="text-align: right">Count</th>
+<th style="text-align: right">Total</th>
+<th style="text-align: right">Rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Approved occupational role</td>
+<td style="text-align: right">4</td>
+<td style="text-align: right">6</td>
+<td style="text-align: right">66.7%</td>
+</tr>
+<tr>
+<td>Verified annual salary</td>
+<td style="text-align: right">1</td>
+<td style="text-align: right">6</td>
+<td style="text-align: right">16.7%</td>
+</tr>
+<tr>
+<td>Annual salary coverage within data engineering</td>
+<td style="text-align: right">1</td>
+<td style="text-align: right">4</td>
+<td style="text-align: right">25.0%</td>
+</tr>
+</tbody>
+</table>
+<figure
+    class="interactive-figure"
+    data-interactive-src="/assets/projects/uk-job-market-agents/visualisations/role_salary_coverage.html"
+>
+    <iframe
+        title="Verified annual salary coverage by occupational role"
+        loading="lazy"
+        sandbox="allow-scripts"
+    ></iframe>
+    <p class="interactive-figure-unavailable">
+        The interactive view awaits publication clearance.
+        Numerical results remain available in the accompanying table.
+    </p>
+    <noscript><p>Interactive figures require JavaScript; use the accompanying numerical table.</p></noscript>
+    <p class="interactive-figure-mobile-note">
+        Open the interactive figure separately, or refer to
+        the accompanying table for the numerical results.
+    </p>
+    <a class="interactive-figure-link">
+        Open interactive salary coverage figure
+    </a>
+    <figcaption>
+        Verified annual salary coverage within the approved
+        occupational role population.
+    </figcaption>
+</figure>
+<p>Role eligibility and salary eligibility are independent analytical selections rather than successive stages of a funnel.</p>
+<p>The ambiguous salary scenario retains its approved occupational classification despite requiring salary review. The verified daily rate remains excluded from annual salary analysis.</p>
+<h3 id="54-interpretation-of-results">5.4 Interpretation of results</h3>
+<p>The experiment demonstrates that deterministic processing policies can preserve analytical integrity when interpretation responses are incomplete, ambiguous or unsuccessful.</p>
+<p>It does not establish language model classification accuracy.</p>
+<h2 id="6-technical-deep-dive">6. Technical deep dive</h2>
+<p>The technical execution walkthrough examines how the production architecture processes the six synthetic advertisements.</p>
+<p>Rather than replacing production validation with simplified demonstration logic, the experiment injects controlled interpretation functions at the language model boundary.</p>
+<h3 id="61-execution-trace">6.1 Execution trace</h3>
+<p>The controlled experiment records nine agent invocation attempts:</p>
+<table>
+<thead>
+<tr>
+<th>Agent responsibility</th>
+<th style="text-align: right">Invocation attempts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Classification</td>
+<td style="text-align: right">6</td>
+</tr>
+<tr>
+<td>Salary evidence extraction</td>
+<td style="text-align: right">3</td>
+</tr>
+<tr>
+<td>Total</td>
+<td style="text-align: right">9</td>
+</tr>
+</tbody>
+</table>
+<p>One classification invocation produces a controlled failure. The invocation count therefore represents attempted operations rather than successful completions.</p>
+<p>Salary extraction is conditional on earlier processing decisions and the availability of sufficiently complete source content.</p>
+<p><img alt="Processing flow for one advert, including the conditions for salary extraction." loading="lazy" decoding="async" width="473" height="1180" src="/_astro/single_advertisement_orchestration.BMM_pZMO_18rN9A.svg"></p>
+<h3 id="62-failure-isolation">6.2 Failure isolation</h3>
+<p>The experiment deliberately introduces a classification-agent failure to examine its effect on the wider processing population.</p>
+<p>The failed advertisement remains represented in the record-level output, while the remaining advertisements continue through their respective processing paths.</p>
+<p>Moving the failing advertisement to the beginning of the input population preserves the per-record outcomes and analytical report in this controlled experiment.</p>
+<p>This demonstrates failure isolation for the tested reordering, rather than general order invariance or a universal guarantee of production fault tolerance.</p>
+<p><img alt="Processing flow for batch failure isolation." loading="lazy" decoding="async" width="717" height="752" src="/_astro/batch_failure_isolation.DkaYfdk1_Z1p4Ay1.svg"></p>
+<h3 id="63-independent-analytical-populations">6.3 Independent analytical populations</h3>
+<p>Analytical eligibility is evaluated according to the requirements of each measurement.</p>
+<p>An approved occupational classification does not require a verified annual salary. Equally, the architecture permits overall salary eligibility to be evaluated independently of approved occupational classifications.</p>
+<p>Grouped salary coverage requires both an eligible salary and an approved role.</p>
+<p>The synthetic population demonstrates the first distinction but does not contain a verified salary outside an approved role group.</p>
+<p><img alt="Role and salary eligibility are assessed separately. Role analysis uses approved role classifications. Salary analysis uses verified annual salaries, so a verified day rate is excluded from annual salary analysis." loading="lazy" decoding="async" width="521" height="297" src="/_astro/analytical_eligibility.DTlmHP73_VCvEc.svg"></p>
+<h2 id="7-testing-and-reproducibility">7. Testing and reproducibility</h2>
+<p>Reproducibility is treated as an engineering requirement rather than a property inferred from successful execution.</p>
+<p>The project combines automated regression tests, controlled experiments, preserved source inputs and deterministic output generation.</p>
+<h3 id="71-automated-validation">7.1 Automated validation</h3>
+<p>The test suite exercises individual processing contracts and their integration across the wider analytical pipeline.</p>
+<p>Validation includes:</p>
+<ul>
+<li>Structural contracts and classification constraints.</li>
+<li>Salary recognition, verification and analytical eligibility.</li>
+<li>Classification disagreement and review handling.</li>
+<li>Processing failure isolation.</li>
+<li>Analytical population reconciliation.</li>
+<li>Deterministic report construction and serialisation.</li>
+</ul>
+<p>The tests distinguish between successful interpretation and successful enforcement of analytical policy.</p>
+<h3 id="72-independent-review-and-cross-model-assurance">7.2 Independent review and cross-model assurance</h3>
+<p>Claude reviewed the synthetic distribution independently of the implementation conversation and identified weaknesses that successful demonstration runs had not exposed. Daedalus reproduced the reported behaviour using isolated deterministic probes, distinguished defects from policy choices, and implemented targeted corrections. Hephaestus reviewed the remediation report and regression additions; Alex, the project owner, gave final approval to the validated replacement archive for v1.0.0.</p>
+<p>Claude, Daedalus and Hephaestus are AI assistants. This was cross-model, AI-assisted review followed by a human acceptance decision, not an independent human audit. Different models can share blind spots; their agreement is not a correctness guarantee.</p>
+<p>The five decisions were:</p>
+<ul>
+<li><strong>Salary context:</strong> Check both sides of quoted evidence and conservatively require review for recognised clipped limits, ranges and conditional compensation, including OTE and pro-rata wording. New tests cover the five reproduced cases, related variants and annual-eligibility consequences.</li>
+<li><strong>Role matching:</strong> Require word boundaries for engineering terms and give explicit title roles precedence over incidental description mentions. Mixed titles still use a documented fixed ordering.</li>
+<li><strong>CSV export:</strong> Neutralise formula-like prefixes in external text fields and preserve embedded CR/LF through correct quoting. Numeric values remain unchanged; the protective apostrophe is an intentional text transformation.</li>
+<li><strong>Coverage semantics:</strong> Retain approved <code>OTHER</code> and <code>UNKNOWN</code> classifications where supplied, while making clear that classification approval is not evidence of an in-scope occupation. Existing denominators are unchanged.</li>
+<li><strong>Production hygiene:</strong> Remove the duplicate test function from the classifier module while retaining the legitimate test.</li>
+</ul>
+<p>The expanded packaged suite passes 98 cases: the two existing demonstration tests, 44 salary-context cases and 52 extracted synthetic regressions. The development suite records 654 passes, two credential-gated skips and one known work-pattern expected failure. These are the Lesson 56 acceptance results, not measurements of live-model accuracy.</p>
+<p>Two independently staged archives are byte-identical. Two isolated demonstration runs plus overwrite preserve all four original CSV hashes and the six-scenario outcomes: four processed, one classification review and one failure; role coverage 4/6, annual salary coverage 1/6 and within-role coverage 1/4. Repeatability establishes consistent execution of the tested rules. It does not establish that the rules, inputs or model interpretations are correct in every case; the review itself demonstrates why that distinction matters.</p>
+<h3 id="73-reproduce-the-approved-synthetic-distribution">7.3 Reproduce the approved synthetic distribution</h3>
+<p>The approved v1.0.0 synthetic distribution contains <strong>46 archive members and 45 verified payload hashes</strong>; the generated manifest excludes its own self-hash. It includes the production modules with the reviewed remediation, three example files, four test modules, project metadata and the scoped MIT licence and distribution records.</p>
+<ul>
+<li><a href="../../assets/projects/uk-job-market-agents/downloads/uk-job-market-agents-v1.0.0.zip">Download v1.0.0 source archive (ZIP)</a></li>
+<li><a href="../../assets/projects/uk-job-market-agents/downloads/SHA256SUMS" download="SHA256SUMS">Download SHA256SUMS checksum file</a></li>
+</ul>
+<p>These links are prepared for production and validated locally. Successful public reader access has not yet been established. The approved archive’s SHA-256 is:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>b204a8ed772c97ea2f775c5d6c4804b6b6bbe80f2285751adf65dd1371d2b4d4</span></span></code></pre>
+<p>After downloading, compare its digest before extracting it (<code>shasum -a 256 uk-job-market-agents-v1.0.0.zip</code> on macOS, or <code>sha256sum uk-job-market-agents-v1.0.0.zip</code> on Linux). From the extracted directory:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">python3</span><span style="color:#79B8FF"> -m</span><span style="color:#9ECBFF"> venv</span><span style="color:#9ECBFF"> .venv</span></span>
+<span class="line"><span style="color:#B392F0">.venv/bin/python</span><span style="color:#79B8FF"> -m</span><span style="color:#9ECBFF"> pip</span><span style="color:#9ECBFF"> install</span><span style="color:#79B8FF"> -c</span><span style="color:#9ECBFF"> requirements-acceptance.txt</span><span style="color:#9ECBFF"> .</span><span style="color:#9ECBFF"> pytest</span></span>
+<span class="line"><span style="color:#B392F0">.venv/bin/python</span><span style="color:#79B8FF"> -m</span><span style="color:#9ECBFF"> pip</span><span style="color:#9ECBFF"> check</span></span>
+<span class="line"><span style="color:#B392F0">.venv/bin/python</span><span style="color:#79B8FF"> -m</span><span style="color:#9ECBFF"> examples.run_offline_demo</span></span>
+<span class="line"><span style="color:#B392F0">.venv/bin/python</span><span style="color:#79B8FF"> -m</span><span style="color:#9ECBFF"> pytest</span><span style="color:#79B8FF"> -q</span></span></code></pre>
+<p>The archive README supplies the Windows environment-path equivalent. Installation downloads dependencies; execution of the demonstration and packaged tests requires no API credentials, private research inputs or live inference. Expected packaged result: <strong>98 passed</strong>, with no skips or expected failures.</p>
+<p>Replacement acceptance used Python 3.10.20 in a fresh isolated environment with a copied interpreter and reused installed dependencies. Networking and access to both original repositories were denied; production imports resolved from the isolated installation. Both dependency checks passed. This was not a fresh install of the historical pinned dependency snapshot. The preserved constraints and dependency inventory identify that earlier environment; fresh installation and other platforms require validation.</p>
+<p>The generated reports are written to <code>data/processed/public_demo/</code>. The four original CSV hashes remain unchanged across repeated runs and overwrite. Existing output files are replaced, and the four-file write is not transactional.</p>
+<table>
+<thead>
+<tr>
+<th>Output</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>jobs.csv</code></td>
+<td>Record-level processing outcomes</td>
+</tr>
+<tr>
+<td><code>batch_summary.csv</code></td>
+<td>Processing population reconciliation</td>
+</tr>
+<tr>
+<td><code>analytical_samples.csv</code></td>
+<td>Overall analytical eligibility</td>
+</tr>
+<tr>
+<td><code>role_family_summary.csv</code></td>
+<td>Grouped occupational and salary coverage</td>
+</tr>
+</tbody>
+</table>
+<p>The packaged tests cover population reconciliation, replacement determinism and the reviewed remediation contracts. They are a deliberately curated synthetic subset of the development suite; historical empirical fixtures are excluded.</p>
+<h3 id="74-interactive-analytical-outputs">7.4 Interactive analytical outputs</h3>
+<p>The private research implementation includes an optional visualisation layer that consumes generated analytical reports without repeating classification or verification. It can produce standalone figures or three HTML files sharing one Plotly runtime.</p>
+<p>That layer, its generated interactive HTML and the bundled JavaScript runtime are excluded from the approved synthetic distribution. Plotly redistribution review remains separate from synthetic-data provenance and Adzuna clearance. The numerical tables remain available here while the interactive figures await clearance.</p>
+<p>Local validation used Plotly.py 6.9.0 and Plotly.js 3.7.0. Exact hashes and local reproduction instructions are retained in the project documentation; this is not a public download or reproduction route for those assets.</p>
+<p>The shared files reduce the measured uncompressed payload by 66.55%, excluding accompanying notices and transport overhead. This is a delivery change, not an analytical result or a browser performance measurement. Redistribution review remains incomplete: the generated runtime and HTML files are local validation artefacts, excluded from normal publication builds until clearance is established.</p>
+<p>Separating analytical computation from visual presentation ensures that figures communicate established results rather than introduce independent analytical decisions.</p>
+<h3 id="75-reproducibility-boundaries">7.5 Reproducibility boundaries</h3>
+<p>The validated synthetic distribution must be distinguished from the original snapshot-backed empirical research. Its local verification does not establish public availability.</p>
+<p>Reproduction of the empirical investigation requires the original source snapshots, associated metadata, captured interpretation responses and relevant implementation history.</p>
+<p>These inputs are not currently available as a complete public reproduction package.</p>
+<p>Replaying captured language model responses reproduces recorded interpretations; it does not establish that fresh model inference would produce identical results.</p>
+<h2 id="8-limitations">8. Limitations</h2>
+<p>The project deliberately distinguishes demonstrated capabilities from unsupported conclusions.</p>
+<h3 id="81-analytical-limitations">8.1 Analytical limitations</h3>
+<ul>
+<li>Advertisement-level observations do not necessarily represent distinct vacancies.</li>
+<li>Search-result selection and provider coverage may introduce systematic bias.</li>
+<li>Incomplete descriptions may omit relevant occupational or salary evidence.</li>
+<li>Provider-generated salary estimates are not equivalent to verified advertised salaries.</li>
+<li>The synthetic experiment does not establish empirical labour market characteristics.</li>
+</ul>
+<h3 id="82-technical-limitations">8.2 Technical limitations</h3>
+<ul>
+<li>Controlled interpretation responses do not measure live language model accuracy.</li>
+<li>The synthetic experiment does not establish general production latency, operating costs or scalability.</li>
+<li>Deterministic outputs do not imply correct interpretation or deterministic live language model inference.</li>
+<li>Salary verification establishes consistency with supported local evidence, not guaranteed remuneration or advert authenticity. Unrecognised wording, conditions outside the inspected context and competing quotations remain risks; conservative checks may send legitimate pay to review.</li>
+<li>Classification remains heuristic with limited taxonomy and fixed mixed-title precedence. Live accuracy and prompt-injection resistance are unmeasured.</li>
+<li>CSV neutralisation and round-trip tests do not establish safety in every spreadsheet client or import mode. Removing protective prefixes or re-saving files can restore formula risks.</li>
+<li>Publication of multiple report files is not currently transactional.</li>
+<li>The demonstrated failure isolation applies to the tested conditions.</li>
+</ul>
+<h3 id="83-publication-limitations">8.3 Publication limitations</h3>
+<p>The original empirical research uses data obtained from the Adzuna API.</p>
+<p>Redistribution clearance remains outstanding. Empirical measurements and private research inputs are not presented here. The identified provenance uncertainty was addressed with newly authored synthetic salary examples on 11 December 2026. Repeated validation preserved the six scenario outcomes and analytical eligibility counts. The scoped MIT decision and exact replacement archive have been approved; deployment and unauthenticated public reader verification remain outstanding. The bounded provenance review does not constitute exhaustive legal clearance.</p>
+<p>The synthetic workflow demonstrates reproducibility of the processing architecture under the tested conditions. Public reader access remains unverified; the distribution does not reproduce the original empirical findings.</p>
+<h2 id="9-conclusion">9. Conclusion</h2>
+<p>Trustworthy analytical outputs require more than successful data collection and information extraction.</p>
+<p>Explicit provenance, deterministic validation, transparent exclusion criteria and reproducible analytical populations are necessary to establish what the available evidence can legitimately support.</p>
+<p>This project demonstrates how language model interpretation can be combined with conventional software engineering without transferring control of analytical policy to the language model.</p>
+<p>The resulting architecture makes uncertainty, disagreement and failure visible while preserving the distinction between available information and acceptable analytical evidence.</p>
+<h2 id="10-future-development">10. Future development</h2>
+<p>The longer-term objective is to develop a UK Job Market Observatory.</p>
+<p>Potential extensions include recurring data acquisition, additional data sources, longitudinal analysis, automated reporting and cloud-based analytical infrastructure.</p>
+<p>These capabilities represent future development rather than functionality delivered by the current implementation.</p>
+<p>The same architectural principle will remain central to that development: interpretation may be probabilistic, but enforceable analytical policy should remain explicit, deterministic and testable.</p>
+</div></article><dialog data-diagram-viewer aria-label="Enlarged diagram" data-astro-cid-xfetlsnp><div class="viewer-content" data-astro-cid-xfetlsnp><div class="controls" aria-label="Diagram controls" data-astro-cid-xfetlsnp><button type="button" data-close autofocus data-astro-cid-xfetlsnp>Close diagram</button><button type="button" data-zoom-out data-astro-cid-xfetlsnp>Zoom out</button><button type="button" data-zoom-in data-astro-cid-xfetlsnp>Zoom in</button><button type="button" data-fit data-astro-cid-xfetlsnp>Fit width</button><output aria-live="polite" data-astro-cid-xfetlsnp></output></div><p data-astro-cid-xfetlsnp>Scroll within the diagram to explore it. Press Escape to return to the article.</p><div class="viewport" tabindex="0" role="region" aria-label="Scrollable enlarged diagram" data-astro-cid-xfetlsnp><img alt="" data-astro-cid-xfetlsnp></div></div></dialog><script type="module">var e=document.querySelector(`[data-diagram-viewer]`);if(e){let t=e.querySelector(`img`),n=e.querySelector(`.viewport`),r=e.querySelector(`output`),i=e.querySelector(`[data-zoom-in]`),a=e.querySelector(`[data-zoom-out]`),o,s=1,c=1,l=e=>{c=Math.max(.1,Math.min(4,e)),t.style.width=`${s*c}px`,r.textContent=`${Math.round(c*100)}%`,i.disabled=c>=4,a.disabled=c<=.1};i.addEventListener(`click`,()=>l(c*1.5)),a.addEventListener(`click`,()=>l(c/1.5)),e.querySelector(`[data-fit]`).addEventListener(`click`,()=>l(n.clientWidth/s)),e.querySelector(`[data-close]`).addEventListener(`click`,()=>e.close()),e.addEventListener(`close`,()=>o?.focus());for(let r of document.querySelectorAll(`[data-diagram-links] img`)){let i=new URL(r.src);if(!i.pathname.endsWith(`.svg`)&&i.searchParams.get(`f`)!==`svg`)continue;let a=r.closest(`p`);if(!a)continue;let c=document.createElement(`button`);c.type=`button`,c.className=`diagram-open`,c.textContent=`Enlarge diagram`,c.setAttribute(`aria-label`,`Enlarge diagram: ${r.alt}`),c.setAttribute(`aria-haspopup`,`dialog`),c.addEventListener(`click`,()=>{o=c,s=r.naturalWidth||r.width,t.src=r.src,t.alt=r.alt,e.setAttribute(`aria-label`,`Enlarged diagram: ${r.alt}`),e.showModal(),l(1),n.scrollTo(0,0)});let u=document.createElement(`p`);u.style.textAlign=`center`,u.append(c),a.after(u)}}</script></main><footer class="site-footer" data-astro-cid-jo6i4kqk><div class="content-container footer-container" data-astro-cid-jo6i4kqk><p data-astro-cid-jo6i4kqk>&copy; 2026 Alex Wilkinson</p><p data-astro-cid-jo6i4kqk>Built with <a href="https://astro.build/" data-astro-cid-jo6i4kqk>Astro</a>.</p></div></footer></body></html><script type="module">var e=document.querySelectorAll(`[data-project-base]`);for(let t of e){let e=t.dataset.projectBase??``,n=t.querySelectorAll(`[data-interactive-src]`),r=window.matchMedia(`(min-width: 641px)`);for(let i of n){let n=i.dataset.interactiveSrc;if(!n||!n.startsWith(`/assets/`))continue;let a=i.querySelector(`iframe`),o=i.querySelector(`.interactive-figure-link`),s=`${e}${n}`;if(t.dataset.localFigures!==`true`)continue;o&&(o.href=s);let c=()=>{a&&(r.matches?a.hasAttribute(`src`)||(a.src=s):a.removeAttribute(`src`))};c(),r.addEventListener(`change`,c)}}</script>
